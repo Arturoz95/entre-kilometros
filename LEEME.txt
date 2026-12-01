@@ -1,0 +1,12 @@
+ENTRE KILÓMETROS — Para mi mejor amiga
+
+1. Extrae el ZIP completo. Abre index.html con Chrome, Safari, Edge o Firefox.
+2. Contraseña: 2450. También acepta 2,450 o 2450 km.
+3. Para compartir como página web, sube TODOS los archivos de esta carpeta a un hosting estático (por ejemplo, Vercel o Netlify). No requiere instalación, paquetes ni servidor. No está publicada todavía.
+4. Música: pieza original de piano suave, empieza al desbloquear el sobre si el navegador lo permite. Puedes pausarla o activarla con Música en cualquier pantalla. No incluye grabación de voz.
+10. Después de abrir el sobre, puedes cambiar entre tres pantallas: Carta y abrazo (incluye el final secreto), Frasquito y Nuestros planes. La música sigue sonando durante la navegación.
+5. Para editar la carta, abre index.html en un editor de texto. Los 30 mensajes y la contraseña están en app.js. Las fotografías y la música están en assets/.
+6. Los 25 planes y el progreso del frasco se guardan localmente si el navegador permite almacenamiento; no se envía información a ningún servidor.
+7. La contraseña es simbólica: está visible en portada y se verifica en JavaScript. No constituye seguridad real; no compartas datos privados en un hosting público sin protección adicional.
+8. Distancia aproximada en línea recta: 2450 km (fórmula de Haversine, radio terrestre 6371 km; coordenadas de referencia de ciudades: Nogales 31.30862,-110.94217; Emiliano Zapata 17.74058,-91.76635). No es distancia por carretera. Fuentes: https://www.geodatos.net/coordenadas/mexico/nogales y https://www.geodatos.net/coordenadas/mexico/emiliano-zapata-chp
+9. Las fotos originales están reescaladas para la web, conservando su contenido. El texto habla de una visita futura sin fecha específica. Los planes son propuestas, no citas confirmadas.
